@@ -6,6 +6,8 @@ const SIGHT_UNITS = [
   ['I', 'am', 'the', 'like', 'to', 'a', 'have', 'is', 'he', 'my', 'we', 'make', 'for', 'me', 'with', 'she', 'see', 'look'],
   ['are', 'that', 'of', 'they', 'you', 'do', 'one', 'two', 'three', 'four', 'five', 'here', 'go', 'from', 'yellow', 'blue', 'green', 'what'],
   ['said', 'was', 'where', 'come', 'play', 'any', 'down', 'her', 'how', 'away', 'give', 'little', 'funny', 'were', 'some', 'going', 'know', 'live'],
+  ['find', 'again', 'over', 'pretty', 'all', 'now', 'black', 'brown', 'white', 'good', 'could', 'open', 'please', 'want', 'every', 'this', 'round', 'may'],
+  ['be', 'saw', 'our', 'eat', 'soon', 'walk', 'who', 'there', 'into', 'out', 'so', 'then', 'new', 'too', 'when', 'say', 'under', 'no'],
 ];
 
 const wd = {
